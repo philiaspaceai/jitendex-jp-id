@@ -69,7 +69,7 @@ def main():
     # changelog
     chp = os.path.join(ROOT, "CHANGELOG.md")
     ch = open(chp, encoding="utf-8").read() if os.path.exists(chp) else "# Changelog\n"
-    if a.revision not in ch.split("\n")[0:30]:
+    if f"## {a.revision}" not in ch:
         notes = open(a.notes_file, encoding="utf-8").read() if a.notes_file else f"Rilis {a.revision}."
         entry = f"\n## {a.revision} — {datetime.date.today().isoformat()}\n\n{notes.strip()}\n"
         ch = ch.replace("\n## ", entry + "\n## ", 1) if "\n## " in ch else ch + entry
