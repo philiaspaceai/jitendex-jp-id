@@ -1,0 +1,25 @@
+name: validate
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Repo sanity
+        run: |
+          python -m py_compile scripts/pipeline/*.py scripts/update/*.py scripts/audit/*.py tests/*.py
+          python - <<'PY'
+          import json, re
+          idx = json.load(open("index.json"))
+          for k in ("title", "format", "revision", "sequenced", "isUpdatable", "indexUrl", "downloadUrl"):
+              assert k in idx, k
+          assert re.fullmatch(r"\d+(\.\d+){1,3}", idx["revision"]), idx["revision"]
+          assert idx["isUpdatable"] is True
+          lock = json.load(open("upstream.lock.json"))
+          assert lock["dictionary"]["revision"] == idx["revision"]
+          json.load(open("golden/entries.json"))
+          print("OK index", idx["revision"], "upstream", lock["upstream"]["revision"])
+          PY

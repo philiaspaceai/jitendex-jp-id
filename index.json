@@ -1,0 +1,15 @@
+{
+  "title": "Jitendex JP-ID",
+  "format": 3,
+  "revision": "2026.12.18.0",
+  "sequenced": true,
+  "author": "Ren (philiaspaceai) — proyek Jitendex JP-ID",
+  "url": "https://github.com/philiaspaceai/jitendex-jp-id",
+  "description": "Versi Jepang→Indonesia dari Jitendex. Makna tiap entri direkonstruksi dari empat kamus monolingual Jepang (広辞苑, 旺文社国語辞典, 三省堂国語辞典, 新明解国語辞典); struktur identik dengan Jitendex JP-EN. Kalimat contoh Jepang bersumber dari Tatoeba; terjemahan Indonesia dibuat khusus untuk kamus ini.",
+  "attribution": "Berdasarkan Jitendex © Stephen Kraus (CC BY-SA 4.0, https://jitendex.org). Data JMdict © Electronic Dictionaries Research Group (edrdg.org). Kalimat contoh dari Tatoeba (CC BY 2.0 FR). Glyph HanaMinA © Hanazono Font License / OFL. Makna & terjemahan Indonesia © 2026 proyek Jitendex JP-ID, dilisensikan CC BY-SA 4.0. Lihat NOTICE.md.",
+  "sourceLanguage": "ja",
+  "targetLanguage": "id",
+  "isUpdatable": true,
+  "indexUrl": "https://github.com/philiaspaceai/jitendex-jp-id/releases/latest/download/index.json",
+  "downloadUrl": "https://github.com/philiaspaceai/jitendex-jp-id/releases/latest/download/jitendex-jp-id.zip"
+}

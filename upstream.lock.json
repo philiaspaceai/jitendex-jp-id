@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "dictionary": {
+    "title": "Jitendex JP-ID",
+    "revision": "2026.12.18.0",
+    "released_at": "2026-12-18",
+    "url": "https://github.com/philiaspaceai/jitendex-jp-id"
+  },
+  "upstream": {
+    "title": "Jitendex.org [2026-06-06]",
+    "revision": "2026.06.06.0",
+    "sha256": "c27400a82d018caf905d17104a6462c286210448502fa46e0ca04911edbc0bac",
+    "size_bytes": 38444501,
+    "entries": 432643,
+    "banks": 217,
+    "note": "Zip sumber Jitendex JP-EN tidak ikut di-commit; unduh dari upstream resmi lalu cocokkan sha256. Manifest ada di upstream/manifest.jsonl.gz."
+  },
+  "counts": {
+    "entries": 432643,
+    "banks": 217,
+    "media_files": 249
+  },
+  "audits": {
+    "validate_all": "432643/432643 OK",
+    "audit_struct_deficit": 0,
+    "accepted_exceptions": {
+      "registered-trademark": {
+        "entries": 37,
+        "boxes": 44,
+        "reason": "span ® di dalam teks gloss sumber; 14 entri memuat ® di teks gloss ID, sisanya pakai istilah generik"
+      }
+    },
+    "audit_examples": {
+      "boxes": 50804,
+      "empty": 0
+    },
+    "bundle_mismatch": 0,
+    "lint_false_positive_entries": 3720
+  },
+  "build": {
+    "builder": "scripts/pipeline/entry_builder.py",
+    "draft_docs": "docs/draft-spec.md, docs/style-guide.md",
+    "models": "muse-ember-1.1 (draft/terjemahan), deepseek-v4.1-flash (shortening)"
+  }
+}

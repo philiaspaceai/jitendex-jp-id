@@ -1,0 +1,58 @@
+[
+    [
+        "★",
+        "popular",
+        2,
+        "entri prioritas tinggi",
+        2
+    ],
+    [
+        "bentuk prioritas",
+        "frequent",
+        1,
+        "ejaan atau bacaan prioritas dari entri ini",
+        1
+    ],
+    [
+        "bentuk tak beraturan",
+        "archaism",
+        0,
+        "ejaan atau bacaan tak beraturan dari entri ini",
+        1
+    ],
+    [
+        "bentuk kanji lama",
+        "archaism",
+        0,
+        "bentuk karakter lama (kyūjitai)",
+        1
+    ],
+    [
+        "bacaan usang",
+        "archaism",
+        0,
+        "bacaan arkais atau usang",
+        1
+    ],
+    [
+        "bentuk jarang dipakai",
+        "archaism",
+        0,
+        "bentuk yang jarang dipakai dari entri ini",
+        1
+    ],
+    [
+        "bentuk ateji",
+        "expression",
+        1,
+        "bacaan ateji (fonetis)",
+        0
+    ],
+    [
+        "bacaan khusus",
+        "expression",
+        1,
+        "jukujikun (bacaan idiomatik gabungan kanji) atau gikun (bacaan idiosinkratik satu kanji)",
+        0
+    ]
+]

@@ -1,0 +1,10 @@
+# data kerja & artefak besar (tidak di-commit)
+/work/
+/dist/
+/dictionaries/
+*.log
+__pycache__/
+*.pyc
+.env
+.DS_Store
+!docs/
