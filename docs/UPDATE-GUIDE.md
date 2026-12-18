@@ -104,6 +104,14 @@ lalu memverifikasi `https://github.com/philiaspaceai/jitendex-jp-id/releases/lat
 menunjuk revision baru. Syarat: release **bukan draft/prerelease** (gh default), tag `v<rev>`,
 nama asset persis `jitendex-jp-id.zip` dan `index.json`.
 
+## 7b. Situs (SEO) setelah rilis
+
+Perbarui `site/index.html` (teks "Revisi terbaru"), `site/install.html`, dan `lastmod` di
+`site/sitemap.xml`, commit & push (workflow `pages` auto-deploy). Setelah situs hidup, kirim ulang
+IndexNow (key file `site/<key>.txt`; POST `https://api.indexnow.org/indexnow` dengan `host`
+`philiaspaceai.github.io`, `key`, `keyLocation`, `urlList`). Google menyerap lewat sitemap/tautan;
+submit manual di Search Console bila perlu.
+
 ## 8. Cek manual cepat
 
 ```bash

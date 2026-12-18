@@ -49,6 +49,10 @@ lalu `docs/UPDATE-GUIDE.md` untuk perintah konkretnya.
   `check_bundle_alignment.py`) yang butuh workdir penuh.
 - `docs/` — `ARCHITECTURE.md`, `UPDATE-GUIDE.md`, `AI-PLAYBOOK.md`, `draft-spec.md`,
   `style-guide.md`, `LICENSING.md`.
+- `site/` — situs GitHub Pages (SEO): `index.html`, `install.html` (JSON-LD FAQ/HowTo, OG),
+  `robots.txt`, `sitemap.xml`, `llms.txt`, `og.png`; di-deploy oleh `.github/workflows/pages.yml`
+  ke https://philiaspaceai.github.io/jitendex-jp-id/ . Saat rilis baru: perbarui teks revisi di
+  `site/index.html` + `site/install.html` dan `lastmod` di `site/sitemap.xml`.
 - `golden/`, `tests/` — smoke test.
 
 ## 4. Alur update singkat
