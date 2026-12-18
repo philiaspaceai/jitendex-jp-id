@@ -1,0 +1,13 @@
+# Jitendex JP-ID
+> Kamus Jepang–Indonesia untuk Yomitan (432.643 entri), lokalisasi Jitendex JP–EN ke bahasa Indonesia.
+
+## Halaman
+- https://philiaspaceai.github.io/jitendex-jp-id/ — ikhtisar, fitur, FAQ
+- https://philiaspaceai.github.io/jitendex-jp-id/install.html — cara pasang & update di Yomitan
+
+## Sumber
+- Repo: https://github.com/philiaspaceai/jitendex-jp-id
+- Rilis terbaru: https://github.com/philiaspaceai/jitendex-jp-id/releases/latest
+- Zip kamus: https://github.com/philiaspaceai/jitendex-jp-id/releases/latest/download/jitendex-jp-id.zip
+- index.json (auto-update): https://github.com/philiaspaceai/jitendex-jp-id/releases/latest/download/index.json
+- Lisensi data: CC BY-SA 4.0; kode: MIT (https://github.com/philiaspaceai/jitendex-jp-id/blob/main/NOTICE.md)

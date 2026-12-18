@@ -1,8 +1,14 @@
 # Jitendex JP-ID
 
-Kamus **Jepang → Indonesia** untuk [Yomitan](https://github.com/yomidevs/yomitan), hasil lokalisasi
+[![Situs](https://img.shields.io/badge/situs-philiaspaceai.github.io%2Fjitendex--jp--id-3fb950)](https://philiaspaceai.github.io/jitendex-jp-id/)
+[![Rilis](https://img.shields.io/github/v/release/philiaspaceai/jitendex-jp-id?label=rilis)](https://github.com/philiaspaceai/jitendex-jp-id/releases/latest)
+[![Lisensi data](https://img.shields.io/badge/data-CC%20BY--SA%204.0-lightgrey)](LICENSE)
+[![Lisensi kode](https://img.shields.io/badge/kode-MIT-blue)](LICENSE-CODE)
+
+**Kamus Jepang–Indonesia (Japanese–Indonesian dictionary) untuk Yomitan**, hasil lokalisasi
 1:1 dari [Jitendex JP–EN](https://jitendex.org) (© Stephen Kraus, CC BY-SA 4.0).
 432.643 entri · 217 term bank · 249 media · format Yomitan v3 (`sequenced: true`).
+Situs panduan & FAQ: **https://philiaspaceai.github.io/jitendex-jp-id/**
 
 - Makna tiap entri **direkonstruksi dari empat kamus monolingual Jepang** (広辞苑, 旺文社国語辞典,
   三省堂国語辞典, 新明解国語辞典) — bukan terjemahan mentah dari bahasa Inggris.

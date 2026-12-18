@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="philiaspaceai">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<meta property="og:site_name" content="Jitendex JP-ID">
+<meta property="og:locale" content="id_ID">
+<meta property="og:image" content="https://philiaspaceai.github.io/jitendex-jp-id/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://philiaspaceai.github.io/jitendex-jp-id/og.png">
+<title>Cara Pasang &amp; Update Jitendex JP-ID di Yomitan — Kamus Jepang–Indonesia</title>
+<meta name="description" content="Panduan lengkap pasang kamus Jepang–Indonesia Jitendex JP-ID di Yomitan: import dari URL zip GitHub Releases, aktifkan update otomatis, dan troubleshooting.">
+<meta name="keywords" content="cara pasang kamus Yomitan, install Jitendex JP-ID, Yomitan import URL, update kamus Yomitan, kamus Jepang Indonesia Yomitan">
+<link rel="canonical" href="https://philiaspaceai.github.io/jitendex-jp-id/install.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cara Pasang &amp; Update Jitendex JP-ID di Yomitan">
+<meta property="og:description" content="Panduan pasang kamus Jepang–Indonesia Jitendex JP-ID di Yomitan + auto-update.">
+<meta property="og:url" content="https://philiaspaceai.github.io/jitendex-jp-id/install.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Cara pasang Jitendex JP-ID di Yomitan", "description": "Pasang kamus Jepang–Indonesia Jitendex JP-ID ke ekstensi Yomitan dari URL zip rilis GitHub.", "totalTime": "PT2M", "tool": [{"@type": "HowToTool", "name": "Yomitan (ekstensi browser)"}], "step": [{"@type": "HowToStep", "name": "Buka pengaturan Yomitan", "text": "Buka Yomitan → Settings → Dictionaries."}, {"@type": "HowToStep", "name": "Import dari URL", "text": "Klik Import lalu tempel URL zip: https://github.com/philiaspaceai/jitendex-jp-id/releases/latest/download/jitendex-jp-id.zip"}, {"@type": "HowToStep", "name": "Selesaikan impor", "text": "Tunggu Yomitan mengimpor kamus. Kamus Jitendex JP-ID muncul di daftar."}, {"@type": "HowToStep", "name": "Aktifkan auto-update", "text": "Klik Check for updates di halaman Dictionaries agar pembaruan berikutnya terdeteksi otomatis."}]}</script>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand">Jitendex JP-ID</div>
+<ul><li><a href="index.html">Beranda</a></li><li><a href="install.html">Pasang &amp; Update</a></li><li><a href="https://github.com/philiaspaceai/jitendex-jp-id">GitHub</a></li><li><a href="https://github.com/philiaspaceai/jitendex-jp-id/releases/latest">Rilis terbaru</a></li></ul></div></header>
+<main>
+<div class="hero"><div class="wrap">
+<h1>Cara Pasang &amp; Update Jitendex JP-ID di Yomitan</h1>
+<p class="lead">Kamus Jepang–Indonesia Jitendex JP-ID dipasang sekali, lalu diperbarui otomatis lewat menu <strong>Check for updates</strong> di Yomitan.</p>
+</div></div>
+<section><div class="wrap">
+<h2>Pasang pertama kali (disarankan lewat URL)</h2>
+<ol>
+<li>Buka <strong>Yomitan → Settings → Dictionaries</strong>.</li>
+<li>Klik <strong>Import</strong>, pilih impor dari URL, lalu tempel:<br><code>https://github.com/philiaspaceai/jitendex-jp-id/releases/latest/download/jitendex-jp-id.zip</code></li>
+<li>Tunggu impor selesai. Di daftar kamus akan muncul <strong>Jitendex JP-ID</strong> (revisi 2026.12.18.0).</li>
+<li>Klik <strong>Check for updates</strong> sekali; ini menghubungkan kamus ke <code>indexUrl</code> sehingga rilis berikutnya terdeteksi otomatis.</li>
+</ol>
+<h3>Kenapa harus dari URL?</h3>
+<p>Auto-update Yomitan membutuhkan URL sumber yang tersimpan saat impor. Kalau kamu memasang dari file zip lokal (unduh manual), kamus tetap jalan tetapi tidak mendapat tombol Update otomatis — untuk pindah ke jalur auto-update, impor sekali lagi dari URL di atas.</p>
+<h2>Update ke versi berikutnya</h2>
+<ol>
+<li>Buka <strong>Yomitan → Settings → Dictionaries</strong>.</li>
+<li>Klik <strong>Check for updates</strong>. Jika ada rilis baru, muncul tanda <code>!</code> / tombol <strong>Update</strong>.</li>
+<li>Klik <strong>Update</strong>. Yomitan mengunduh zip dari <code>downloadUrl</code> dan mengganti kamus lama otomatis.</li>
+</ol>
+<p>Detail teknis: <code>index.json</code> memuat <code>revision</code>, <code>isUpdatable</code>, <code>indexUrl</code>, dan <code>downloadUrl</code>. Bandingkan juga rilis di <a href="https://github.com/philiaspaceai/jitendex-jp-id/releases">GitHub Releases</a> atau <a href="https://github.com/philiaspaceai/jitendex-jp-id/blob/main/CHANGELOG.md">CHANGELOG</a>.</p>
+<h2>Troubleshooting</h2>
+<ul>
+<li><strong>Tombol Update tidak muncul</strong> — pastikan impor pertama dari URL; lalu cek internet; atau unduh zip rilis terbaru dan impor ulang.</li>
+<li><strong>Impor gagal</strong> — pastikan URL zip benar (<a href="https://github.com/philiaspaceai/jitendex-jp-id/releases/latest/download/jitendex-jp-id.zip">https://github.com/philiaspaceai/jitendex-jp-id/releases/latest/download/jitendex-jp-id.zip</a>) dan ukuran ±72 MB; coba browser/desktop.</li>
+<li><strong>Kamus lama masih ada setelah update</strong> — nonaktifkan/hapus entri lama yang diimpor dari file lokal, sisakan yang dari URL.</li>
+<li><strong>Ingin pakai di beberapa browser</strong> — impor URL yang sama di tiap profil Yomitan; revisi akan dicek sendiri-sendiri.</li>
+</ul>
+<p><a href="index.html">← Kembali ke beranda</a></p>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p><strong>Jitendex JP-ID</strong> — <a href="https://github.com/philiaspaceai/jitendex-jp-id/blob/main/NOTICE.md">Atribusi &amp; lisensi</a> · <a href="https://github.com/philiaspaceai/jitendex-jp-id">GitHub</a> · Halaman diperbarui 2026-12-18.</p>
+</div></footer>
+</body></html>
