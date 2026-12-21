@@ -1,0 +1,246 @@
+# titles-map.tsv — tooltip EN -> ID (kunci spasi biasa)
+# pola dinamis ditangani builder: 'X is the old character form of Y'
+'ku' adjective (archaic)	adjektiva 'ku' (kuno)
+'shiku' adjective (archaic)	adjektiva 'shiku' (kuno)
+'taru' adjective	adjektiva 'taru'
+Brazilian	ragam Brazil
+Buddhism	Buddhisme
+Chinese mythology	mitologi Tionghoa
+Christianity	Kristen
+Godan verb - -aru special class	verba godan - kelas khusus -aru
+Godan verb - Iku/Yuku special class	verba godan - kelas khusus iku/yuku
+Godan verb with 'bu' ending	verba godan berakhiran 'bu'
+Godan verb with 'gu' ending	verba godan berakhiran 'gu'
+Godan verb with 'ku' ending	verba godan berakhiran 'ku'
+Godan verb with 'mu' ending	verba godan berakhiran 'mu'
+Godan verb with 'nu' ending	verba godan berakhiran 'nu'
+Godan verb with 'ru' ending	verba godan berakhiran 'ru'
+Godan verb with 'ru' ending (irregular verb)	verba godan berakhiran 'ru' (tak beraturan)
+Godan verb with 'su' ending	verba godan berakhiran 'su'
+Godan verb with 'tsu' ending	verba godan berakhiran 'tsu'
+Godan verb with 'u' ending	verba godan berakhiran 'u'
+Godan verb with 'u' ending (special class)	verba godan berakhiran 'u' (kelas khusus)
+Greek mythology	mitologi Yunani
+Hokkaido-ben	dialek Hokkaidō (Hokkaidō-ben)
+Ichidan verb	verba ichidan
+Ichidan verb - kureru special class	verba ichidan - kelas khusus kureru
+Ichidan verb - zuru verb (alternative form of -jiru verbs)	verba ichidan - zuru (bentuk alternatif verba -jiru)
+Internet	internet
+Internet slang	slang internet
+Japanese mythology	mitologi Jepang
+Kansai-ben	dialek Kansai
+Kantou-ben	dialek Kantō
+Kuru verb - special class	verba kuru - kelas khusus
+Kyoto-ben	dialek Kyōto
+Kyuushuu-ben	dialek Kyūshū
+Loanwords coined in Japan	kata bentukan Jepang (wasei)
+Nagano-ben	dialek Nagano (Nagano-ben)
+Nidan verb (lower class) with 'dzu' ending (archaic)	verba nidan kelas bawah berakhiran 'dzu' (kuno)
+Nidan verb (lower class) with 'gu' ending (archaic)	verba nidan kelas bawah berakhiran 'gu' (kuno)
+Nidan verb (lower class) with 'hu/fu' ending (archaic)	verba nidan kelas bawah berakhiran 'hu/fu' (kuno)
+Nidan verb (lower class) with 'ku' ending (archaic)	verba nidan kelas bawah berakhiran 'ku' (kuno)
+Nidan verb (lower class) with 'mu' ending (archaic)	verba nidan kelas bawah berakhiran 'mu' (kuno)
+Nidan verb (lower class) with 'nu' ending (archaic)	verba nidan kelas bawah berakhiran 'nu' (kuno)
+Nidan verb (lower class) with 'ru' ending (archaic)	verba nidan kelas bawah berakhiran 'ru' (kuno)
+Nidan verb (lower class) with 'su' ending (archaic)	verba nidan kelas bawah berakhiran 'su' (kuno)
+Nidan verb (lower class) with 'tsu' ending (archaic)	verba nidan kelas bawah berakhiran 'tsu' (kuno)
+Nidan verb (lower class) with 'u' ending and 'we' conjugation (archaic)	verba nidan kelas bawah berakhiran 'u' dengan konjugasi 'we' (kuno)
+Nidan verb (lower class) with 'yu' ending (archaic)	verba nidan kelas bawah berakhiran 'yu' (kuno)
+Nidan verb (lower class) with 'zu' ending (archaic)	verba nidan kelas bawah berakhiran 'zu' (kuno)
+Nidan verb (upper class) with 'bu' ending (archaic)	verba nidan kelas atas berakhiran 'bu' (kuno)
+Nidan verb (upper class) with 'gu' ending (archaic)	verba nidan kelas atas berakhiran 'gu' (kuno)
+Nidan verb (upper class) with 'hu/fu' ending (archaic)	verba nidan kelas atas berakhiran 'hu/fu' (kuno)
+Nidan verb (upper class) with 'ku' ending (archaic)	verba nidan kelas atas berakhiran 'ku' (kuno)
+Nidan verb (upper class) with 'ru' ending (archaic)	verba nidan kelas atas berakhiran 'ru' (kuno)
+Nidan verb (upper class) with 'tsu' ending (archaic)	verba nidan kelas atas berakhiran 'tsu' (kuno)
+Nidan verb (upper class) with 'yu' ending (archaic)	verba nidan kelas atas berakhiran 'yu' (kuno)
+Nidan verb with 'u' ending (archaic)	verba nidan berakhiran 'u' (kuno)
+Osaka-ben	dialek Ōsaka
+Roman mythology	mitologi Romawi
+Ryuukyuu-ben	dialek Ryukyu (Ryūkyū-ben)
+Shinto	Shinto
+Tosa-ben	dialek Tosa
+Touhoku-ben	dialek Tōhoku
+Tsugaru-ben	dialek Tsugaru (Tsugaru-ben)
+Yodan verb with 'bu' ending (archaic)	verba yodan berakhiran 'bu' (kuno)
+Yodan verb with 'gu' ending (archaic)	verba yodan berakhiran 'gu' (kuno)
+Yodan verb with 'hu/fu' ending (archaic)	verba yodan berakhiran 'hu/fu' (kuno)
+Yodan verb with 'ku' ending (archaic)	verba yodan berakhiran 'ku' (kuno)
+Yodan verb with 'mu' ending (archaic)	verba yodan berakhiran 'mu' (kuno)
+Yodan verb with 'ru' ending (archaic)	verba yodan berakhiran 'ru' (kuno)
+Yodan verb with 'su' ending (archaic)	verba yodan berakhiran 'su' (kuno)
+Yodan verb with 'tsu' ending (archaic)	verba yodan berakhiran 'tsu' (kuno)
+abbreviation	singkatan
+adjectival nouns or quasi-adjectives (keiyodoshi)	adjektiva-na (keiyōdōshi)
+adjective (keiyoushi)	adjektiva-i (keiyōshi)
+adjective (keiyoushi) - yoi/ii class	adjektiva (kelas yoi/ii)
+adverb (fukushi)	adverbia (fukushi)
+adverb taking the 'to' particle	adverbia yang mengambil partikel 'to'
+agriculture	pertanian
+anatomy	anatomi
+archaic	arkais (kuno)
+archaic or obsolete reading	bacaan arkais atau usang
+archaic/formal form of na-adjective	adjektiva-na ragam kuno/formal
+archeology	arkeologi
+architecture	arsitektur
+art, aesthetics	seni, estetika
+astronomy	astronomi
+ateji (phonetic) reading	bacaan ateji (fonetis)
+audiovisual	audiovisual
+auxiliary	bantu
+auxiliary adjective	adjektiva bantu
+auxiliary verb	verba bantu
+aviation	penerbangan
+baseball	bisbol
+biochemistry	biokimia
+biology	biologi
+botany	botani
+boxing	tinju
+business	dunia usaha
+card games	permainan kartu
+chemistry	kimia
+children's language	bahasa anak-anak
+civil engineering	teknik sipil
+clothing	pakaian
+colloquial	ragam cakapan
+computing	komputasi
+conjunction	konjungsi
+copula	kopula
+counter	kata penggolong
+crystallography	kristalografi
+dated term	istilah kuno
+dentistry	kedokteran gigi
+derogatory	merendahkan
+ecology	ekologi
+economics	ekonomi
+electricity, elec. eng.	kelistrikan, teknik elektro
+electronics	elektronika
+embryology	embriologi
+engineering	teknik
+entomology	entomologi
+euphemistic	eufemisme
+expressions (phrases, clauses, etc.)	ungkapan (frasa, klausa, dsb.)
+familiar language	ragam akrab
+female term or language	ragam feminin
+figure skating	seluncur indah
+film	film
+finance	keuangan
+fishing	memancing
+food, cooking	makanan, tata boga
+form applies only to these sense numbers	bentuk berlaku hanya untuk nomor makna ini
+form applies only to this sense number	bentuk berlaku hanya untuk nomor makna ini
+form applies to every sense number above	bentuk berlaku untuk semua nomor makna di atas
+formal or literary term	ragam formal/sastra
+full name of a particular person	nama lengkap orang tertentu
+gardening, horticulture	berkebun, hortikultura
+genetics	genetika
+geography	geografi
+geology	geologi
+geometry	geometri
+go (game)	permainan go
+golf	golf
+grammar	tata bahasa
+hanafuda	hanafuda
+high priority form	bentuk prioritas
+historical term	istilah historis
+honorific or respectful (sonkeigo) language	bahasa honorifik (sonkeigo)
+horse racing	pacuan kuda
+humble (kenjougo) language	bahasa rendah hati (kenjōgo)
+idiomatic expression	ungkapan idiomatis
+interjection (kandoushi)	interjeksi (kandōshi)
+intransitive verb	verba intransitif
+irregular form	bentuk tak beraturan
+irregular nu verb	verba nu tak beraturan
+irregular ru verb, plain form ends with -ri	verba ru tak beraturan, bentuk dasar berakhiran -ri
+jocular, humorous term	bersenda gurau, humor
+jukujikun (idiomatic reading of a kanji compound) or gikun (idiosyncratic reading of a particular kanji)	jukujikun (bacaan idiomatik gabungan kanji) atau gikun (bacaan idiosinkratik satu kanji)
+kabuki	kabuki
+law	hukum
+legend	legenda
+linguistics	linguistik
+logic	logika
+mahjong	mahjong
+male term or language	ragam maskulin
+manga	manga
+manga slang	slang manga
+martial arts	seni bela diri
+mathematics	matematika
+mechanical engineering	teknik mesin
+medicine	kedokteran
+meteorology	meteorologi
+military	militer
+mineralogy	mineralogi
+mining	pertambangan
+motorsport	balap motor
+music	musik
+no associated kanji forms	tidak ada bentuk kanji terkait
+noh	noh
+noun (common) (futsuumeishi)	nomina (kata benda)
+noun or participle which takes the aux. verb suru	nomina/partisipel yang mengambil verba bantu suru
+noun or verb acting prenominally	nomina/verba yang berfungsi prenominal
+noun, used as a prefix	prefiks nomina
+noun, used as a suffix	sufiks nomina
+nouns which may take the genitive case particle 'no'	nomina yang dapat mengambil partikel no
+numeric	numeralia
+obsolete term	istilah usang
+old kanji form (kyūjitai)	bentuk kanji lama (kyūjitai)
+onomatopoeic or mimetic word	kata onomatope/mimetik
+ornithology	ornitologi
+paleontology	paleontologi
+particle	partikel
+pathology	patologi
+pharmacology	farmakologi
+philosophy	filsafat
+photography	fotografi
+physics	fisika
+physiology	fisiologi
+place name	nama tempat
+poetical term	istilah puitis
+polite (teineigo) language	bahasa sopan (teineigo)
+politics	politik
+pre-noun adjectival (rentaishi)	adjektiva prenominal (rentaishi)
+prefix	prefiks
+printing	percetakan
+professional wrestling	gulat profesional
+pronoun	pronomina
+proverb	peribahasa
+psychiatry	psikiatri
+psychoanalysis	psikoanalisis
+psychology	psikologi
+quotation	kutipan
+railway	perkeretaapian
+rare term	kata langka
+rarely used form	bentuk jarang dipakai
+reading applies only to these sense numbers	bacaan berlaku hanya untuk nomor makna ini
+reading applies only to this sense number	bacaan berlaku hanya untuk nomor makna ini
+reading applies to every sense number above	bacaan berlaku untuk semua nomor makna di atas
+religion	agama
+sensitive	sensitif
+shogi	shogi
+skiing	ski
+slang	slang
+spelling and reading variants	varian ejaan dan bacaan
+sports	olahraga
+statistics	statistika
+stock market	pasar saham
+su verb - precursor to the modern suru	verba su - bentuk kuno dari suru
+suffix	sufiks
+sumo	sumo
+surgery	bedah
+suru verb - included	verba suru - termasuk
+suru verb - special class	verba suru - kelas khusus
+telecommunications	telekomunikasi
+television	televisi
+trademark	merek dagang
+transitive verb	verba transitif
+unclassified	tak terklasifikasi
+valid form/reading combination	kombinasi bentuk/bacaan yang sah
+valid only for these forms and/or readings	hanya sah untuk bentuk dan/atau bacaan ini
+verb unspecified	verba tak dispesifikasi
+veterinary terms	istilah kedokteran hewan
+video games	permainan video
+vulgar expression or word	ungkapan kasar
+word usually written using kana alone	biasanya ditulis dengan kana saja
+work of art, literature, music, etc. name	judul karya seni, sastra, musik, dsb.
+yojijukugo	yoji-jukugo (idiom 4 kanji)
+zoology	zoologi

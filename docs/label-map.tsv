@@ -1,0 +1,70 @@
+# label-map.tsv — terjemahan label tetap & konten kecil (key \t hasil-ID)
+# dipakai builder untuk label kotak, nama bahasa, dsb. (kunci pakai spasi biasa; sumber \xa0 dinormalisasi)
+Note	Catatan
+See also	Lihat juga
+Antonym	Antonim
+forms	bentuk
+spelling and reading variants	varian ejaan dan bacaan
+Language of Origin	Bahasa Asal
+Explanation	Penjelasan
+Literally	Secara harfiah
+Konsep	Konsep
+Kanji	Kanji
+wasei	wasei (kata bentukan Jepang)
+English	Inggris
+French	Prancis
+German	Jerman
+Dutch	Belanda
+Portuguese	Portugis
+Spanish	Spanyol
+Italian	Italia
+Russian	Rusia
+Chinese	Tionghoa
+Korean	Korea
+Sanskrit	Sanskerta
+Ainu	Ainu
+Arabic	Arab
+Greek	Yunani
+Latin	Latin
+Turkish	Turki
+Hindi	Hindi
+Thai	Thai
+Vietnamese	Vietnam
+Hebrew	Ibrani
+Persian	Persia
+Malay	Melayu
+Okinawan	Okinawa
+Ryukyuan	Ryukyu
+Pali	Pali
+Tamil	Tamil
+Telugu	Telugu
+Mongolian	Mongolia
+Nepali	Nepal
+Burmese	Myanmar
+Khmer	Khmer
+Lao	Laos
+Tagalog	Tagalog
+Indonesian	Indonesia
+Swedish	Swedia
+Norwegian	Norwegia
+Danish	Denmark
+Finnish	Finlandia
+Polish	Polandia
+Czech	Ceko
+Hungarian	Hungaria
+Romanian	Rumania
+Ukrainian	Ukraina
+Icelandic	Islandia
+Irish	Irlandia
+Welsh	Wales
+Gaelic	Gaelik
+Slovak	Slowakia
+Slovene	Slovenia
+Serbian	Serbia
+Croatian	Kroasia
+Bulgarian	Bulgaria
+Esperanto	Esperanto
+Yiddish	Yiddish
+Amharic	Amharik
+Swahili	Swahili
+Zulu	Zulu

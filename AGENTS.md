@@ -137,3 +137,14 @@ Detail lengkap + cara memeriksa hasil tiap langkah: `docs/UPDATE-GUIDE.md`.
 Berhenti dan tulis laporan jelas (apa yang kurang) bila: 4 kamus referensi tidak ada, zip sumber
 tidak cocok sha256, `run_gates` gagal dan penyebabnya tidak jelas, atau perubahan akan melanggar
 struktur. **Jangan** menebak/mengarang isi gloss atau contoh.
+
+## 9. Alur update klasifikasi (sejak rilis 2026.12.21.0)
+
+- Diff → `classify_update.py` (kind task + `identity_fix.jsonl`) → `mechanical_build.py` untuk
+  semua task non-LLM → `prepare_llm_update.py` hanya untuk task `draft-*` → draft worker →
+  `build_llm_drafts.py` → `merge_into_zip.py` v2 (pool base berbasis identitas + assert
+  identitas output) → `run_gates.py`. Detail di `docs/UPDATE-GUIDE.md` §9.
+- Jangan pakai `merge_into_zip.py` lama: urutan bank base zip (di-sort `seq` oleh `build_final.py`)
+  ≠ urutan manifest; pool `(b,i)` akan menukar entri.
+- Draft JP-ID boleh punya sense lebih banyak dari sumber (rekonstruksi 4 kamus); gate hanya
+  menolak defisit.

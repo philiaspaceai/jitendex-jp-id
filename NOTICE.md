@@ -12,7 +12,7 @@ makna/gloss direkonstruksi dan diterjemahkan ke bahasa Indonesia, terjemahan con
 Sumber & atribusi yang wajib dipertahankan:
 
 - **Jitendex** © Stephen Kraus — https://jitendex.org — CC BY-SA 4.0. Struktur entri, kerangka makna,
-  dan sebagian isi diturunkan dari Jitendex JP–EN (revisi 2026.06.06.0).
+  dan sebagian isi diturunkan dari Jitendex JP–EN (revisi 2026.11.23.0).
 - **JMdict** © Electronic Dictionaries Research Group (EDRDG) — https://www.edrdg.org — CC BY-SA 4.0
   (data leksikal yang dipakai Jitendex).
 - **Tatoeba** — contoh kalimat Jepang — https://tatoeba.org — CC BY 2.0 FR.

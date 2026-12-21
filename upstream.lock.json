@@ -2,26 +2,26 @@
   "schema": 1,
   "dictionary": {
     "title": "Jitendex JP-ID",
-    "revision": "2026.12.18.0",
-    "released_at": "2026-12-18",
+    "revision": "2026.12.21.0",
+    "released_at": "2026-12-21",
     "url": "https://github.com/philiaspaceai/jitendex-jp-id"
   },
   "upstream": {
-    "title": "Jitendex.org [2026-06-06]",
-    "revision": "2026.06.06.0",
-    "sha256": "c27400a82d018caf905d17104a6462c286210448502fa46e0ca04911edbc0bac",
-    "size_bytes": 38444501,
-    "entries": 432643,
-    "banks": 217,
+    "title": "Jitendex.org [2026-11-23]",
+    "revision": "2026.11.23.0",
+    "sha256": "18d1821d46047dcdeebe6d57a5bd2aade2490fe18251ff1159d584b93a035e1e",
+    "size_bytes": 38934978,
+    "entries": 437367,
+    "banks": 219,
     "note": "Zip sumber Jitendex JP-EN tidak ikut di-commit; unduh dari upstream resmi lalu cocokkan sha256. Manifest ada di upstream/manifest.jsonl.gz."
   },
   "counts": {
-    "entries": 432643,
-    "banks": 217,
+    "entries": 437367,
+    "banks": 219,
     "media_files": 249
   },
   "audits": {
-    "validate_all": "432643/432643 OK",
+    "validate_all": "437367/437367 OK",
     "audit_struct_deficit": 0,
     "accepted_exceptions": {
       "registered-trademark": {
@@ -31,11 +31,10 @@
       }
     },
     "audit_examples": {
-      "boxes": 50804,
+      "boxes": 51386,
       "empty": 0
     },
-    "bundle_mismatch": 0,
-    "lint_false_positive_entries": 3720
+    "bundle_mismatch": 0
   },
   "build": {
     "builder": "scripts/pipeline/entry_builder.py",

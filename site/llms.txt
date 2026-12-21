@@ -1,5 +1,5 @@
 # Jitendex JP-ID
-> Kamus Jepang–Indonesia untuk Yomitan (432.643 entri), lokalisasi Jitendex JP–EN ke bahasa Indonesia.
+> Kamus Jepang–Indonesia untuk Yomitan (437.367 entri), lokalisasi Jitendex JP–EN ke bahasa Indonesia.
 
 ## Halaman
 - https://philiaspaceai.github.io/jitendex-jp-id/ — ikhtisar, fitur, FAQ

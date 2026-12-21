@@ -7,7 +7,7 @@
 
 **Kamus Jepang–Indonesia (Japanese–Indonesian dictionary) untuk Yomitan**, hasil lokalisasi
 1:1 dari [Jitendex JP–EN](https://jitendex.org) (© Stephen Kraus, CC BY-SA 4.0).
-432.643 entri · 217 term bank · 249 media · format Yomitan v3 (`sequenced: true`).
+437.367 entri · 219 term bank · 249 media · format Yomitan v3 (`sequenced: true`).
 Situs panduan & FAQ: **https://philiaspaceai.github.io/jitendex-jp-id/**
 
 - Makna tiap entri **direkonstruksi dari empat kamus monolingual Jepang** (広辞苑, 旺文社国語辞典,

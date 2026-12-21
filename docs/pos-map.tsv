@@ -1,0 +1,228 @@
+# pos-map.tsv — code \t label-ID \t title-ID
+# label = chip yang tampil di popup; title = tooltip.
+n	nomina	nomina (kata benda)
+uk	kana	biasanya ditulis dengan kana saja
+exp	ungkapan	ungkapan (frasa, klausa, dsb.)
+vs	suru	nomina/partisipel yang mengambil verba bantu suru
+vt	transitif	verba transitif
+comp	komputasi	komputasi
+vi	intransitif	verba intransitif
+adj-no	adjektiva-no	nomina yang dapat mengambil partikel no
+adj-na	adjektiva-na	adjektiva-na (keiyōdōshi)
+adv	adverbia	adverbia (fukushi)
+v1	ichidan	verba ichidan
+arch	arkais	arkais (kuno)
+abbr	singkatan	singkatan
+v5r	godan	verba godan berakhiran 'ru'
+rare	langka	kata langka
+col	cakapan	ragam cakapan
+adv-to	adverbia-to	adverbia yang mengambil partikel 'to'
+hist	historis	istilah historis
+adj-i	adjektiva-i	adjektiva-i (keiyōshi)
+on-mim	onomatope	kata onomatope/mimetik
+food	kuliner	makanan, tata boga
+v5s	godan	verba godan berakhiran 'su'
+med	medis	kedokteran
+yoji	yoji	yoji-jukugo (idiom 4 kanji)
+id	idiom	ungkapan idiomatis
+sl	slang	slang
+Buddh	Buddhisme	Buddhisme
+v5k	godan	verba godan berakhiran 'ku'
+adj-f	prenominal	nomina/verba yang berfungsi prenominal
+int	interjeksi	interjeksi (kandōshi)
+v5u	godan	verba godan berakhiran 'u'
+math	matematika	matematika
+proverb	peribahasa	peribahasa
+chem	kimia	kimia
+v5m	godan	verba godan berakhiran 'mu'
+sports	olahraga	olahraga
+adj-t	adjektiva-taru	adjektiva 'taru'
+n-suf	sufiks	sufiks nomina
+music	musik	musik
+hon	honorifik	bahasa honorifik (sonkeigo)
+anat	anatomi	anatomi
+law	hukum	hukum
+physics	fisika	fisika
+obs	usang	istilah usang
+form	formal	ragam formal/sastra
+baseb	bisbol	bisbol
+astron	astronomi	astronomi
+derog	merendahkan	merendahkan
+dated	kuno	istilah kuno
+suf	sufiks	sufiks
+sumo	sumo	sumo
+pn	pronomina	pronomina
+ling	linguistik	linguistik
+pol	sopan	bahasa sopan (teineigo)
+biol	biologi	biologi
+net-sl	slang net	slang internet
+adj-ix	adjektiva	adjektiva (kelas yoi/ii)
+finc	keuangan	keuangan
+v5t	godan	verba godan berakhiran 'tsu'
+pref	prefiks	prefiks
+num	numeralia	numeralia
+gramm	tata bahasa	tata bahasa
+mahj	mahjong	mahjong
+conj	konjungsi	konjungsi
+ksb	dialek Kansai	dialek Kansai (Kansai-ben)
+ctr	penggolong	kata penggolong
+bot	botani	botani
+go	go (permainan)	permainan go
+hum	rendah hati	bahasa rendah hati (kenjōgo)
+geol	geologi	geologi
+vs-i	suru (termasuk)	verba suru - termasuk
+vs-s	suru (khusus)	verba suru - kelas khusus
+vulg	kasar	ungkapan kasar
+internet	internet	internet
+joc	bersenda	bersenda gurau, humor
+MA	bela diri	seni bela diri
+vidg	gim video	permainan video
+n-pref	prefiks	prefiks nomina
+mil	militer	militer
+sens	sensitif	sensitif
+fam	akrab	ragam akrab
+poet	puisi	istilah puitis
+chn	anak-anak	bahasa anak-anak
+adj-pn	prenominal	adjektiva prenominal (rentaishi)
+v5g	godan	verba godan berakhiran 'gu'
+cards	kartu	permainan kartu
+prt	partikel	partikel
+min	mineralogi	mineralogi
+print	percetakan	percetakan
+Shinto	Shinto	Shinto
+aux-v	verba bantu	verba bantu
+Christn	Kristen	Kristen
+archit	arsitektur	arsitektur
+tradem	merek dagang	merek dagang
+phil	filsafat	filsafat
+bus	bisnis	dunia usaha
+golf	golf	golf
+v5b	godan	verba godan berakhiran 'bu'
+hanaf	hanafuda	hanafuda
+shogi	shogi	shogi
+fem	feminin	ragam feminin
+econ	ekonomi	ekonomi
+art	seni	seni, estetika
+v5k-s	godan (khusus)	verba godan - kelas khusus iku/yuku
+photo	fotografi	fotografi
+telec	telekomunikasi	telekomunikasi
+electr	elektronika	elektronika
+male	maskulin	ragam maskulin
+euph	eufemisme	eufemisme
+rkb	dialek Ryukyu	dialek Ryukyu (Ryūkyū-ben)
+physiol	fisiologi	fisiologi
+zool	zoologi	zoologi
+fish	memancing	memancing
+grmyth	mitologi Yunani	mitologi Yunani
+psy	psikiatri	psikiatri
+vz	zuru	verba ichidan - zuru (bentuk alternatif verba -jiru)
+biochem	biokimia	biokimia
+pharm	farmakologi	farmakologi
+cloth	busana	pakaian
+elec	kelistrikan	kelistrikan, teknik elektro
+v5r-i	godan (tak beraturan)	verba godan berakhiran 'ru' (tak beraturan)
+aviat	penerbangan	penerbangan
+psych	psikologi	psikologi
+genet	genetika	genetika
+osb	dialek Osaka	dialek Osaka (Ōsaka-ben)
+geom	geometri	geometri
+jpmyth	mitologi Jepang	mitologi Jepang
+engr	teknik	teknik
+kabuki	kabuki	kabuki
+logic	logika	logika
+vk	kuru	verba kuru - kelas khusus
+m-sl	slang manga	slang manga
+ktb	dialek Kanto	dialek Kantō (Kantō-ben)
+aux	bantu	bantu
+met	meteorologi	meteorologi
+prowres	gulat profesional	gulat profesional
+stockm	pasar saham	pasar saham
+horse	pacuan kuda	pacuan kuda
+boxing	tinju	tinju
+film	film	film
+ski	ski	ski
+vs-c	verba su	verba su - bentuk kuno dari suru
+rommyth	mitologi Romawi	mitologi Romawi
+noh	noh	noh
+agric	pertanian	pertanian
+dent	kedokteran gigi	kedokteran gigi
+adj-ku	adjektiva-ku	adjektiva 'ku' (kuno)
+archeol	arkeologi	arkeologi
+kyb	dialek Kyoto	dialek Kyoto (Kyōto-ben)
+v4r	yodan	verba yodan berakhiran 'ru' (kuno)
+stat	statistika	statistika
+rail	perkeretaapian	perkeretaapian
+thb	dialek Tohoku	dialek Tōhoku (Tōhoku-ben)
+hob	dialek Hokkaido	dialek Hokkaidō (Hokkaidō-ben)
+adj-nari	adjektiva-nari	adjektiva-na ragam kuno/formal
+tv	televisi	televisi
+quote	kutipan	kutipan
+figskt	seluncur indah	seluncur indah
+unc	tak terklasifikasi	tak terklasifikasi
+politics	politik	politik
+v4k	yodan	verba yodan berakhiran 'ku' (kuno)
+v4h	yodan	verba yodan berakhiran 'hu/fu' (kuno)
+kyu	dialek Kyushu	dialek Kyūshū (Kyūshū-ben)
+v2r-s	nidan	verba nidan kelas bawah berakhiran 'ru' (kuno)
+v4s	yodan	verba yodan berakhiran 'su' (kuno)
+v5u-s	godan (khusus)	verba godan berakhiran 'u' (kelas khusus)
+vr	verba-ri	verba ru tak beraturan, bentuk dasar berakhiran -ri
+cop	kopula	kopula
+chmyth	mitologi Tionghoa	mitologi Tionghoa
+person	nama orang	nama lengkap orang tertentu
+geogr	geografi	geografi
+v2m-s	nidan	verba nidan kelas bawah berakhiran 'mu' (kuno)
+v2h-s	nidan	verba nidan kelas bawah berakhiran 'hu/fu' (kuno)
+ent	entomologi	entomologi
+v5n	godan	verba godan berakhiran 'nu'
+leg	legenda	legenda
+ornith	ornitologi	ornitologi
+civeng	teknik sipil	teknik sipil
+aux-adj	adjektiva bantu	adjektiva bantu
+adj-shiku	adjektiva-shiku	adjektiva 'shiku' (kuno)
+bra	Brazil	ragam Brazil
+ecol	ekologi	ekologi
+motor	motorsport	balap motor
+gardn	berkebun	berkebun, hortikultura
+mining	pertambangan	pertambangan
+v2k-s	nidan	verba nidan kelas bawah berakhiran 'ku' (kuno)
+embryo	embriologi	embriologi
+surg	bedah	bedah
+vet	kedokteran hewan	istilah kedokteran hewan
+v5aru	godan (khusus)	verba godan - kelas khusus -aru
+psyanal	psikoanalisis	psikoanalisis
+v1-s	ichidan (khusus)	verba ichidan - kelas khusus kureru
+cryst	kristalografi	kristalografi
+v4t	yodan	verba yodan berakhiran 'tsu' (kuno)
+mech	teknik mesin	teknik mesin
+v2y-s	nidan	verba nidan kelas bawah berakhiran 'yu' (kuno)
+v2h-k	nidan	verba nidan kelas atas berakhiran 'hu/fu' (kuno)
+v2r-k	nidan	verba nidan kelas atas berakhiran 'ru' (kuno)
+v2t-k	nidan	verba nidan kelas atas berakhiran 'tsu' (kuno)
+tsug	dialek Tsugaru	dialek Tsugaru (Tsugaru-ben)
+v2s-s	nidan	verba nidan kelas bawah berakhiran 'su' (kuno)
+v2t-s	nidan	verba nidan kelas bawah berakhiran 'tsu' (kuno)
+tsb	dialek Tosa	dialek Tosa (Tosa-ben)
+v2a-s	nidan	verba nidan berakhiran 'u' (kuno)
+v2y-k	nidan	verba nidan kelas atas berakhiran 'yu' (kuno)
+pathol	patologi	patologi
+relig	agama	agama
+v4b	yodan	verba yodan berakhiran 'bu' (kuno)
+v2n-s	nidan	verba nidan kelas bawah berakhiran 'nu' (kuno)
+manga	manga	manga
+v4m	yodan	verba yodan berakhiran 'mu' (kuno)
+work	judul karya	judul karya seni, sastra, musik, dsb.
+vn	verba-nu	verba nu tak beraturan
+nab	dialek Nagano	dialek Nagano (Nagano-ben)
+v2d-s	nidan	verba nidan kelas bawah berakhiran 'dzu' (kuno)
+v2b-k	nidan	verba nidan kelas atas berakhiran 'bu' (kuno)
+v2z-s	nidan	verba nidan kelas bawah berakhiran 'zu' (kuno)
+v-unspec	verba	verba tak dispesifikasi
+v4g	yodan	verba yodan berakhiran 'gu' (kuno)
+v2g-s	nidan	verba nidan kelas bawah berakhiran 'gu' (kuno)
+v2k-k	nidan	verba nidan kelas atas berakhiran 'ku' (kuno)
+audvid	audiovisual	audiovisual
+place	nama tempat	nama tempat
+paleo	paleontologi	paleontologi
+v2g-k	nidan	verba nidan kelas atas berakhiran 'gu' (kuno)
+v2w-s	nidan	verba nidan kelas bawah berakhiran 'u' dengan konjugasi 'we' (kuno)

@@ -119,3 +119,25 @@ curl -sL https://github.com/philiaspaceai/jitendex-jp-id/releases/latest/downloa
 curl -sIL https://github.com/philiaspaceai/jitendex-jp-id/releases/latest/download/jitendex-jp-id.zip | head -20
 python3 tests/test_golden.py --zip dist/jitendex-jp-id.zip
 ```
+
+## 9. Alur klasifikasi (dipakai rilis 2026.12.21.0+)
+
+Update besar (banyak perubahan skor/tags) tidak perlu draft ulang semua:
+
+1. `scripts/update/classify_update.py` — klasifikasi `changed`/`added` →
+   `classified.jsonl` (kind: `patch-fields`, `rebuild`, `redirect`, `draft-new`,
+   `draft-structure`, `draft-edit`) + `identity_fix.jsonl` (entri base yang
+   `(term, reading)`-nya beda dari sumber).
+2. `scripts/update/mechanical_build.py` — built untuk kind non-LLM (patch field,
+   rebuild dari draft lama, redirect, identity-fix) → `built/`.
+3. `scripts/pipeline/prepare_llm_update.py` — bundle/brief hanya untuk task `draft-*`;
+   resumable (`--bank-mod/--bank-rem` untuk shard paralel).
+4. Worker menulis draft; `scripts/pipeline/build_llm_drafts.py` — build draft LLM
+   (longgar: jumlah sense draft >= sumber, gloss tidak kosong, `src` contoh valid).
+5. `scripts/update/merge_into_zip.py` v2 — pool base dari identitas entri base
+   (base zip diurut per bank berdasarkan `seq`, bukan urutan `(b,i)` manifest),
+   hemat memori, dan assert identitas `(term, reading, seq)` tiap entri output.
+6. Gate seperti biasa (`scripts/audit/run_gates.py`, tanpa `--skip-schema`).
+
+Catatan: draft JP-ID boleh punya sense LEBIH banyak dari sumber (rekonstruksi 4 kamus);
+gate hanya menolak defisit struktur.
